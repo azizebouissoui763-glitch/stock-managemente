@@ -1,0 +1,2 @@
+# stock-managemente
+stock managemente
